@@ -814,3 +814,17 @@ p { margin: 0 0 1em; max-width: 68ch; }
   .book-now .btn-row .btn { white-space: nowrap; }
   .site-footer { padding-bottom: 96px; } /* room for the floating Call button */
 }
+
+/* ===== Privacy, Terms and Text messages pages ===== */
+.legal .narrow { max-width: 760px; }
+.legal h2 { font-size: 1.35rem; margin: 2rem 0 .6rem; }
+.legal p, .legal li { line-height: 1.6; }
+.legal ul { padding-left: 1.2rem; }
+.legal .updated { color: #5b6b80; font-size: .92rem; }
+.legal blockquote { margin: .8rem 0 1.1rem; padding: .8rem 1rem; border-left: 4px solid #2a5a96; background: #f2f6fb; border-radius: 8px; font-size: .96rem; }
+.legal figure { margin: 1rem 0 1.4rem; }
+.legal figure img { display: block; max-width: min(100%, 560px); height: auto; border: 1px solid #dfe6ef; border-radius: 12px; box-shadow: 0 6px 18px rgba(12, 29, 54, .08); }
+.legal figcaption { font-size: .88rem; color: #5b6b80; margin-top: .4rem; }
+.footer-bottom.legal-links a { color: inherit; }
+.footer-bottom.legal-links + .footer-bottom { margin-top: 8px; padding-top: 0; border-top: 0; }
+.check a { text-decoration: underline; }
