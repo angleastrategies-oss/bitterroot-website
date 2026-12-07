@@ -828,3 +828,27 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .footer-bottom.legal-links a { color: inherit; }
 .footer-bottom.legal-links + .footer-bottom { margin-top: 8px; padding-top: 0; border-top: 0; }
 .check a { text-decoration: underline; }
+
+/* ---------- BITTERROOT'S BEST 2026 award ---------- */
+.award { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+.award img { flex: none; height: auto; }
+.award-hero { margin: 4px 0 16px; padding: 6px 16px 6px 6px; border-radius: 999px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: var(--white); text-align: left; line-height: 1.25; transition: transform .2s ease, background .2s ease; }
+.award-hero img { width: 62px; filter: drop-shadow(0 6px 12px rgba(0,0,0,.35)); }
+.award-hero span { font-size: 1rem; }
+.award-hero b { color: var(--bloom); }
+.award-hero:hover { transform: translateY(-2px); background: rgba(255,255,255,.2); }
+.card-award { position: absolute; top: 8px; right: 8px; z-index: 5; width: 86px; height: auto; filter: drop-shadow(0 6px 12px rgba(12,29,54,.45)); transform: rotate(8deg); }
+.award-inline { display: flex; margin-bottom: 14px; padding: 10px 14px 10px 10px; border-radius: 16px; background: #FFF4F8; border: 1px solid #F6C4D8; color: var(--slate); }
+.award-inline img { width: 64px; }
+.award-inline b { color: #C2346F; }
+@media (max-width: 640px) {
+  .award-hero img { width: 50px; }
+  .award-hero span { font-size: .88rem; }
+  .award-hero { margin: 0 0 12px; }
+  .card-award { width: 72px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .js .award-hero { animation: award-pop .9s cubic-bezier(.3,1.4,.5,1) 1.1s both; }
+  @keyframes award-pop { from { opacity: 0; transform: scale(.7) rotate(-6deg); } to { opacity: 1; transform: none; } }
+}

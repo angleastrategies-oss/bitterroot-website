@@ -35,6 +35,7 @@ Landscape photos work best; resize to about 1600 px wide (under 500 KB) so the s
 | `assets/img/services/vacation-rental-cleaning.jpg` | Vacation Rental Cleaning | Rental hallway with a suitcase (Pexels, free to use) |
 | `assets/img/services/move-out-in-cleaning.jpg` | Move Out/In Cleaning | Moving boxes in a kitchen (Pexels, free to use) |
 | `assets/img/bitterroot-mountains-sunset.jpg` (and `-800.jpg` for phones) | Behind the Book Now form at the bottom of Home, Services and About | Mountains at sunset over a field (Pexels, free to use) |
+| `assets/img/bitterroots-best-2026-carpet-cleaner.png` | Bitterroot's Best 2026 Carpet Cleaner badge: home page top, the Carpet Cleaning card, the Services page and the carpet booking form | Ravalli Republic winner logo. Next year, upload the new logo with this same name and change "2026" in `index.html`, `services.html` and `book.html` |
 | `assets/img/og-image.jpg` | Picture shown when the site is shared on Facebook or in a text (1200 × 630) | Logo, phone number and the hardwood floor job |
 
 **Specialists (About page):** square headshots in `assets/img/team/` (brianna, maggie, dream, kayla, marykathryn, maddy, aniyah, anthony). Raquel and Carson show their first letter until they have photos: save theirs as `assets/img/team/raquel.jpg` and `carson.jpg`, then in `about.html` replace their `<span class="avatar" …>` line with an `<img …>` line copied from someone else's card and change the name.
